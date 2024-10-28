@@ -8,3 +8,4 @@
 
 - [[HtmlExpressions in Polyglot Notebooks]]
 - [[Working with TabularDataResource]]
+- [[Converting TabularDataResource to Microsoft DataFrame]]
