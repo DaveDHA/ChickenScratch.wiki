@@ -7,3 +7,4 @@
 ## Using ChickenScratch.Interactive in Polyglot Notebooks
 
 - [[HtmlExpressions in Polyglot Notebooks]]
+- [[Working with TabularDataResource]]
