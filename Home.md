@@ -9,3 +9,4 @@
 - [[HtmlExpressions in Polyglot Notebooks]]
 - [[Working with TabularDataResource]]
 - [[Converting TabularDataResource to Microsoft DataFrame]]
+- [[Including Registered Formatter Content in Html Expressions]]
