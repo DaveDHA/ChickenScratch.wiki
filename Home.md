@@ -1,1 +1,1 @@
-Welcome to the ChickenScratch wiki!
+[Using ChickenScratch in fsx scripts](Using ChickenScratch in fsx scripts)
