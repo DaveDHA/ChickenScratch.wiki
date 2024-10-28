@@ -10,3 +10,4 @@
 - [[Working with TabularDataResource]]
 - [[Converting TabularDataResource to Microsoft DataFrame]]
 - [[Including Registered Formatter Content in Html Expressions]]
+- [[Hiding Cells In Html Exports]]
