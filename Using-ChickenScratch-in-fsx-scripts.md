@@ -1,4 +1,4 @@
-# ChickenScratch
+# Using ChickenScratch in fsx Scripts
 
 ## Add ChickenScratch to your F# Script
 
