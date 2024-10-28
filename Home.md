@@ -1,1 +1,9 @@
-[[Using ChickenScratch in fsx scripts]]
+# ChickenScratch Documentation
+
+## Using ChickenScratch in FSharp Scripts
+
+- [[Using ChickenScratch in fsx scripts]]
+
+## Using ChickenScratch.Interactive in Polyglot Notebooks
+
+- [[HtmlExpressions in Polyglot Notebooks]]
